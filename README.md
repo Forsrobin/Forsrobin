@@ -17,11 +17,9 @@
   <a href="#projects">Projects</a>
 </p>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Forsrobin/Forsrobin/output/github-contribution-grid-snake-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Forsrobin/Forsrobin/output/github-contribution-grid-snake.svg">
-  <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/Forsrobin/Forsrobin/output/github-contribution-grid-snake.svg">
-</picture>
+<p align="center">
+  <img alt="High Noon: a cowboy shoots my GitHub contribution graph into a barn wall at sunset, one hole per day I committed, ending on a WANTED poster with my stats." src="https://raw.githubusercontent.com/Forsrobin/Forsrobin/output/high-noon.gif" width="800">
+</p>
 
 ## About
 
