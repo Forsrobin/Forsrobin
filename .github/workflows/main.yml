@@ -1,42 +1,56 @@
-name: generate animation
+name: generate high noon
 
 on:
-  # run automatically every 24 hours
+  # every night at 00:00 Swedish time (GitHub cron runs in UTC: 23:00 UTC = 00:00 CET)
   schedule:
-    - cron: "0 */24 * * *" 
-  
+    - cron: "0 23 * * *"
+
   # allows to manually run the job at any time
   workflow_dispatch:
-  
-  # run on every push on the master branch
+
+  # re-render right away when the generator or this workflow changes
   push:
     branches:
-    - master
-    
-  
+      - main
+    paths:
+      - high_noon.py
+      - gifengine.py
+      - glrender.py
+      - assets/**
+      - fonts/**
+      - .github/workflows/main.yml
 
 jobs:
   generate:
-    permissions: 
+    permissions:
       contents: write
     runs-on: ubuntu-latest
-    timeout-minutes: 5
-    
+    timeout-minutes: 30
+
     steps:
-      # generates a snake game from a github user (<github_user_name>) contributions graph, output a svg animation at <svg_out_path>
-      - name: generate github-contribution-grid-snake.svg
-        uses: Platane/snk/svg-only@v3
+      - uses: actions/checkout@v7
+
+      - uses: actions/setup-python@v7
         with:
-          github_user_name: ${{ github.repository_owner }}
-          outputs: |
-            dist/github-contribution-grid-snake.svg
-            dist/github-contribution-grid-snake-dark.svg?palette=github-dark
-          
-          
-      # push the content of <build_dir> to a branch
-      # the content will be available at https://raw.githubusercontent.com/<github_user>/<repository>/<target_branch>/<file> , or as github page
-      - name: push github-contribution-grid-snake.svg to the output branch
-        uses: crazy-max/ghaction-github-pages@v3.1.0
+          python-version: "3.12"
+
+      # the runner has no GPU: Mesa's software rasterizer does the OpenGL work
+      - name: install OpenGL and python packages
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq libgl1 libegl1 libgl1-mesa-dri
+          pip install --quiet "numpy>=1.26" "pillow>=10.1" "moderngl>=5.10"
+
+      # turns the contribution calendar of <github_user_name> into a western shootout GIF
+      - name: generate high-noon.gif
+        run: python high_noon.py --user "${{ github.repository_owner }}" --out dist/high-noon.gif
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+      # push the content of dist to the output branch
+      # the GIF is then served at https://raw.githubusercontent.com/<github_user>/<repository>/output/high-noon.gif
+      - name: push high-noon.gif to the output branch
+        uses: crazy-max/ghaction-github-pages@v5
         with:
           target_branch: output
           build_dir: dist
