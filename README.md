@@ -30,9 +30,9 @@ I am also comfortable working with infrastructure and deployment, and have a str
 * https://opsynk.com/sv  
 
 ### Socials
-* [https://forsrobin.se](forsrobin)
-* [https://github.com/Forsrobin](GitHub)
-* [https://twitter.com/Forsrobin_](Twitter)
+* [Forsrobin](https://forsrobin.se)
+* [Github](https://github.com/Forsrobin)
+* [Twitter](https://twitter.com/Forsrobin_)
 
 <p align="left">
   <img alt="High Noon: a cowboy shoots my GitHub contribution graph into a barn wall at sunset, one hole per day I committed, ending on a WANTED poster with my stats." src="https://raw.githubusercontent.com/Forsrobin/Forsrobin/output/high-noon.gif" width="800">
