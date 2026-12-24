@@ -17,10 +17,6 @@
   <a href="#projects">Projects</a>
 </p>
 
-<p align="center">
-  <img alt="High Noon: a cowboy shoots my GitHub contribution graph into a barn wall at sunset, one hole per day I committed, ending on a WANTED poster with my stats." src="https://raw.githubusercontent.com/Forsrobin/Forsrobin/output/high-noon.gif" width="800">
-</p>
-
 ## About
 
 I work mainly with web development, both frontend and backend.  
@@ -31,8 +27,12 @@ I am also comfortable working with infrastructure and deployment, and have a str
 * https://devshot.info  
 * https://retrophase.se  
 * https://forsrobin.se  
-* https://opsynk.com/en  
+* https://opsynk.com/sv  
 
-> https://forsrobin.se  
-> GitHub https://github.com/Forsrobin  
-> Twitter https://twitter.com/Forsrobin_
+> [https://forsrobin.se](forsrobin)
+> [https://github.com/Forsrobin](GitHub)
+> [https://twitter.com/Forsrobin_](Twitter)
+
+<p align="center">
+  <img alt="High Noon: a cowboy shoots my GitHub contribution graph into a barn wall at sunset, one hole per day I committed, ending on a WANTED poster with my stats." src="https://raw.githubusercontent.com/Forsrobin/Forsrobin/output/high-noon.gif" width="800">
+</p>
