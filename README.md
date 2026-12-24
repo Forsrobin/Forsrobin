@@ -34,6 +34,6 @@ I am also comfortable working with infrastructure and deployment, and have a str
 * [https://github.com/Forsrobin](GitHub)
 * [https://twitter.com/Forsrobin_](Twitter)
 
-<p align="center">
+<p align="left">
   <img alt="High Noon: a cowboy shoots my GitHub contribution graph into a barn wall at sunset, one hole per day I committed, ending on a WANTED poster with my stats." src="https://raw.githubusercontent.com/Forsrobin/Forsrobin/output/high-noon.gif" width="800">
 </p>
